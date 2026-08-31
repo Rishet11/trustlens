@@ -30,7 +30,7 @@ export function ConfidenceBreakdown({
             <Info className="h-3.5 w-3.5 mt-0.5 flex-shrink-0 text-slate-400" />
             <span>
               Weights are heuristic, designed for transparency
-              <br />— not a claim of statistical certainty.
+              <br />They do not claim statistical certainty.
             </span>
           </div>
         </div>

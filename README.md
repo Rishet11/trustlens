@@ -1,4 +1,4 @@
-# 🔍 TrustLens — AI Trust & Context Layer for Web Content
+# 🔍 TrustLens: AI Trust & Context Layer for Web Content
 
 <div align="center">
 
@@ -39,15 +39,15 @@ TrustLens is an AI-powered multi-agent system that adds a transparent "trust ove
 
 ### 🚫 What We're NOT
 
-- **NOT a content moderator** — We don't block or censor anything
-- **NOT a political truth arbiter** — We focus on objective, verifiable claims
-- **NOT overconfident** — We show uncertainty clearly and always link to sources
+- **NOT a content moderator.** We don't block or censor anything
+- **NOT a political truth arbiter.** We focus on objective, verifiable claims
+- **NOT overconfident.** We show uncertainty clearly and always link to sources
 
 ## 🎪 Focus Verticals (MVP)
 
-1. **E-commerce & SaaS** — Product claims, warranties, customer counts
-2. **Learning & Technical Content** — Blog posts, tutorials, educational content
-3. **Professional Content** — LinkedIn posts, reports, whitepapers
+1. **E-commerce & SaaS.** Product claims, warranties, customer counts
+2. **Learning & Technical Content.** Blog posts, tutorials, educational content
+3. **Professional Content.** LinkedIn posts, reports, whitepapers
 
 ---
 
@@ -329,7 +329,7 @@ trustlens/
 
 ## 🗺️ Roadmap
 
-### ✅ Phase 0 — MVP (Hackathon Ready)
+### ✅ Phase 0: MVP (Hackathon Ready)
 
 - [x] Web app with text input
 - [x] Core agent pipeline
@@ -337,21 +337,21 @@ trustlens/
 - [x] Color-coded highlighting
 - [x] Page scoring
 
-### 🔄 Phase 1 — Extension & Multi-Agent
+### 🔄 Phase 1: Extension & Multi-Agent
 
 - [ ] Browser extension for Chrome/Edge
 - [ ] Parallel retrieval workers
 - [ ] Cross-model verification
 - [ ] Real-time agent visualization
 
-### 📋 Phase 2 — API & Reputation
+### 📋 Phase 2: API & Reputation
 
 - [ ] Public REST API with rate limiting
 - [ ] Domain reputation tracking
 - [ ] Organization dashboard
 - [ ] Historical accuracy trends
 
-### 🔮 Phase 3 — Advanced Features
+### 🔮 Phase 3: Advanced Features
 
 - [ ] Blockchain anchoring (Polygon)
 - [ ] Time-decay re-verification
@@ -382,7 +382,7 @@ trustlens/
 
 ## 📄 License
 
-MIT License - See [LICENSE](LICENSE) file
+MIT License. See [LICENSE](LICENSE) for the full text.
 
 ---
 
@@ -396,6 +396,6 @@ Contributions welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) first.
 
 **Built with ❤️ for a more transparent web**
 
-[⬆ Back to Top](#-trustlens--ai-trust--context-layer-for-web-content)
+[⬆ Back to Top](#-trustlens-ai-trust--context-layer-for-web-content)
 
 </div>

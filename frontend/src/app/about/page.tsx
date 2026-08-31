@@ -19,7 +19,7 @@ export default function AboutPage() {
           </h1>
           <p className="text-xl text-slate-600 max-w-2xl mx-auto">
             We believe trust should be transparent, not opaque. Verique helps 
-            you understand the factual basis of any content — without telling you 
+            you understand the factual basis of any content, without telling you
             what to think.
           </p>
         </div>
@@ -33,7 +33,7 @@ export default function AboutPage() {
             </h2>
             <p className="text-slate-700 text-lg leading-relaxed">
               In a world flooded with content, separating fact from fiction shouldn&apos;t 
-              require hours of research. Verique uses AI to do the heavy lifting — 
+              require hours of research. Verique uses AI to do the heavy lifting by
               extracting claims, finding evidence, and presenting it transparently so 
               <strong> you</strong> can make informed decisions.
             </p>
@@ -91,7 +91,7 @@ export default function AboutPage() {
             />
             <FeatureRow 
               title="Confidence Scores" 
-              description="Every verdict comes with a confidence level — no false certainty"
+              description="Every verdict comes with a confidence level, not a claim of certainty"
             />
             <FeatureRow 
               title="Source Links" 
