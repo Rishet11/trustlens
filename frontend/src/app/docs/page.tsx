@@ -96,7 +96,7 @@ export default function DocsPage() {
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-slate-900 mb-4">Verdict Types</h2>
           <div className="grid md:grid-cols-2 gap-4">
-            <VerdictCard verdict="strongly_supported" description="Multiple high-quality sources confirm the claim" color="bg-green-700" />
+            <VerdictCard verdict="strongly_supported" description="The model judges that the evidence strongly supports the claim." color="bg-green-700" />
             <VerdictCard verdict="supported" description="Evidence supports the claim" color="bg-green-500" />
             <VerdictCard verdict="mixed" description="Evidence is conflicting or partial" color="bg-yellow-500" />
             <VerdictCard verdict="weak" description="Limited or low-quality evidence" color="bg-orange-500" />
