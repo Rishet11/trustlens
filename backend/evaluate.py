@@ -31,7 +31,9 @@ async def main():
     for text, expected in cases:
         result = await pipeline.run(text)
         claims = result["claims"]
-        predicted = claims[0].verdict.value if len(claims) == 1 else no_prediction
+        predicted = no_prediction
+        if len(claims) == 1 and claims[0].text.split() == text.split():
+            predicted = claims[0].verdict.value
         matrix[expected, predicted] += 1
 
     correct = sum(matrix[verdict, verdict] for verdict in verdicts)

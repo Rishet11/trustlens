@@ -6,13 +6,13 @@ TrustLens extracts factual claims from text or web pages, searches for evidence,
 
 | API value | Meaning |
 | --- | --- |
-| `strongly_supported` | Multiple high-quality sources confirm the claim. |
+| `strongly_supported` | The model judges that the evidence strongly supports the claim. |
 | `supported` | Evidence generally supports the claim. |
 | `mixed` | Evidence conflicts or supports only part of the claim. |
 | `weak` | The available support is limited or unreliable. |
 | `contradicted` | Evidence contradicts the claim. |
 | `outdated` | Evidence indicates that the claim is no longer current. |
-| `not_verifiable` | The verifier found too little evidence to make a judgment. |
+| `not_verifiable` | There was too little evidence to verify the claim, or verification failed. |
 
 The extraction and classification stages can filter out opinions and predictions before verification.
 
@@ -25,11 +25,11 @@ Clean text → Extract claims → Filter claims → Plan queries
   → Retrieve evidence → Rank sources → Assign verdicts → Format results
 ```
 
-The agents use Groq with Llama 3.3 and Llama 3.1. Retrieval defaults to DuckDuckGo. Source ranking uses relevance, domain reputation, and recency.
+The agents use Groq with Llama 3.3 and Llama 3.1. Retrieval defaults to DuckDuckGo. Source ranking uses relevance and domain reputation. Recency affects ranking when publication dates are available.
 
 ## Run locally
 
-Use Python 3.11 and Node.js. Set `GROQ_API_KEY` in the backend shell. You can create a key in the [Groq console](https://console.groq.com/).
+Use Python 3.11 and Node.js 22. Set `GROQ_API_KEY` in the backend shell. You can create a key in the [Groq console](https://console.groq.com/).
 
 ```bash
 cd backend
@@ -77,7 +77,7 @@ The tests run the LangGraph nodes and stub Groq and web search at the HTTP bound
 
 ## Live evaluation
 
-The [labelled claim set](backend/evaluation/claims.jsonl) has hand-assigned verdicts, label notes, and reference links for public claims. The labels reflect the cited evidence. The pipeline retrieves its own evidence on each run.
+The [labelled claim set](backend/evaluation/claims.jsonl) contains 18 public claims with references and three synthetic cases. Each case has a hand-assigned verdict and a label note. The pipeline retrieves its own evidence on each run.
 
 From the repository root, with the backend environment active and `GROQ_API_KEY` set, run:
 
@@ -85,7 +85,7 @@ From the repository root, with the backend environment active and `GROQ_API_KEY`
 python backend/evaluate.py
 ```
 
-The script sends each claim through the live pipeline and prints exact-match accuracy and a confusion matrix. It scores the verdict the pipeline returns, including fallback verdicts. Inputs that return zero or multiple claims go in the `no_prediction` column and count as incorrect. Results depend on search and model responses at the time of the run.
+The script sends each claim through the live pipeline and prints exact-match accuracy and a confusion matrix. It scores the verdict, including fallback verdicts, when the pipeline returns one claim whose text matches the input after whitespace normalization. Other results go in the `no_prediction` column and count as incorrect. Results depend on search and model responses at the time of the run.
 
 ## License
 
